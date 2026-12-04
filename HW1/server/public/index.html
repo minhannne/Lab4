@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hẹn hò nhưng không yêu</title>
+
+    <style>
+      #card {
+        min-height: 3rem;
+        padding: 1rem;
+        border: 1px solid #aaa;
+        border-radius: 0.5rem;
+        touch-action: pan-y;
+        user-select: none;
+        cursor: grab;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Hẹn hò nhưng không yêu</h1>
+      <p id="card" aria-live="polite">Đang tải thẻ…</p>
+      <button id="undo" type="button" disabled>Hoàn tác</button>
+      <p>Điểm: <span id="score">0</span></p>
+      <p id="save-status" role="status"></p>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
